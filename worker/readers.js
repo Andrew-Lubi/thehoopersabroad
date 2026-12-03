@@ -46,4 +46,7 @@ export const READERS = [
   { id: "mark-stanley", name: "Mark Stanley", email: "mark.stanley253@gmail.com", tokenHash: "e0932516dae833e98fc27d174404ef0e59dcdbb5e935e03b52b751311e6d1efc", active: true },
   { id: "bee-ladher", name: "Bee (Barbara) Ladher", email: "barbara.ladher@hotmail.co.uk", tokenHash: "5e496f81225deff77e4ff66dfc70400b04b963306fa3e114b978dc20cf4666ab", active: true },
   { id: "fatama-ahmed", name: "Fatama Ahmed", email: "fatama_ahmed91@live.co.uk", tokenHash: "24e3d90505e5edf6cc5ed62dfbc0d8f8e8476080fa24ff75fcd1f76ca6d69b08", active: true },
+  { id: "shirley-wolfe", name: "Shirley Wolfe", email: "shirleyewolfe@gmail.com", tokenHash: "060f7e0213f13ba1519d336d5587144131c67269b7f9fb6d00b60537741ca2b2", active: true },
+  { id: "natalie", name: "Natalie", email: "njh76@me.com", tokenHash: "ffb5abad3304379fecb4c895d5dae1d44c27f0c04d6a99c53c264a27141fe6f4", active: true },
+  { id: "claire-brogan", name: "Claire Brogan", email: "clairebrogan10@yahoo.co.uk", tokenHash: "38b6b2eb26ab978fc0d8dfcb107c1d29fdd8dcad891de443f83b14e897ee352c", active: true },
 ];
