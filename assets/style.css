@@ -189,3 +189,5 @@ footer .private-note { font-size: 0.85rem; max-width: 520px; margin: 0 auto; lin
 .post .pair.fit img { height: auto; }
 .post .pair.fit { align-items: start; }
 @media (max-width: 700px) { .post .pair.fit img { max-height: none; } }
+.post figure > .pair { margin: 0; }
+@media (max-width: 700px) { .post .pair.side { grid-template-columns: 1fr 1fr; gap: 8px; } }
