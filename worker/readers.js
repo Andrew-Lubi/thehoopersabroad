@@ -50,4 +50,5 @@ export const READERS = [
   { id: "natalie", name: "Natalie", email: "njh76@me.com", tokenHash: "ffb5abad3304379fecb4c895d5dae1d44c27f0c04d6a99c53c264a27141fe6f4", active: true },
   { id: "claire-brogan", name: "Claire Brogan", email: "clairebrogan10@yahoo.co.uk", tokenHash: "38b6b2eb26ab978fc0d8dfcb107c1d29fdd8dcad891de443f83b14e897ee352c", active: true },
   { id: "rob-lock", name: "Rob Lock", email: "robert.lock7@gmail.com", tokenHash: "62525f93a27db423606111c917643f7bc4144edbe0057ecfa98fdd2f70a08a75", active: true },
+  { id: "neil-marshall-thompson", name: "Neil Thompson", email: "neilmarshallthompson@gmail.com", tokenHash: "68a96295c6b3c08ec051a3d8cf365cef56263f517ffb5c7c265280f34f0adf86", active: true },
 ];
